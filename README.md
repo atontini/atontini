@@ -33,11 +33,12 @@ Public upstream projects where I have authored merged pull requests, grouped by 
 <!-- PROJECTS:START -->
 ### Contributed projects (merged pull requests)
 
-- [aovestdipaperino/tokensave](https://github.com/aovestdipaperino/tokensave) — [134 merged PRs](https://github.com/aovestdipaperino/tokensave/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [aovestdipaperino/tokensave](https://github.com/aovestdipaperino/tokensave) — [175 merged PRs](https://github.com/aovestdipaperino/tokensave/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [aovestdipaperino/plank](https://github.com/aovestdipaperino/plank) — [7 merged PRs](https://github.com/aovestdipaperino/plank/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [alvarogaiotti/FIGBGET](https://github.com/alvarogaiotti/FIGBGET) — [1 merged PR](https://github.com/alvarogaiotti/FIGBGET/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [de-vri-es/serial2-rs](https://github.com/de-vri-es/serial2-rs) — [1 merged PR](https://github.com/de-vri-es/serial2-rs/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [DevelopersLife/DevelopersLife.github.io](https://github.com/DevelopersLife/DevelopersLife.github.io) — [1 merged PR](https://github.com/DevelopersLife/DevelopersLife.github.io/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — [1 merged PR](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) — [1 merged PR](https://github.com/josephmisiti/awesome-machine-learning/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [kushagra10025/OpenGL-Starter](https://github.com/kushagra10025/OpenGL-Starter) — [1 merged PR](https://github.com/kushagra10025/OpenGL-Starter/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [rylev/DMG-01](https://github.com/rylev/DMG-01) — [1 merged PR](https://github.com/rylev/DMG-01/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
@@ -49,11 +50,11 @@ Public upstream projects where I have authored merged pull requests, grouped by 
 A rolling snapshot of my public GitHub work, refreshed weekly. [All activity](https://github.com/atontini?tab=overview).
 
 <!-- ACTIVITY:START -->
-- 2026-11-15 — Opened pull request [zephyrproject-rtos/zephyr-lang-rust#193](https://github.com/zephyrproject-rtos/zephyr-lang-rust/pull/193)
-- 2026-11-15 — Opened pull request [zephyrproject-rtos/zephyr-lang-rust#192](https://github.com/zephyrproject-rtos/zephyr-lang-rust/pull/192)
-- 2026-11-15 — Opened pull request [zephyrproject-rtos/zephyr-lang-rust#191](https://github.com/zephyrproject-rtos/zephyr-lang-rust/pull/191)
-- 2026-11-15 — Merged pull request [aovestdipaperino/tokensave#990](https://github.com/aovestdipaperino/tokensave/pull/990)
-- 2026-11-15 — Merged pull request [aovestdipaperino/tokensave#1019](https://github.com/aovestdipaperino/tokensave/pull/1019)
+- 2026-11-23 — Merged pull request [aovestdipaperino/tokensave#1095](https://github.com/aovestdipaperino/tokensave/pull/1095)
+- 2026-11-22 — Merged pull request [aovestdipaperino/tokensave#1093](https://github.com/aovestdipaperino/tokensave/pull/1093)
+- 2026-11-22 — Pushed changes to [atontini/tokensave](https://github.com/atontini/tokensave)
+- 2026-11-22 — Merged pull request [aovestdipaperino/tokensave#1092](https://github.com/aovestdipaperino/tokensave/pull/1092)
+- 2026-11-22 — Merged pull request [aovestdipaperino/tokensave#1091](https://github.com/aovestdipaperino/tokensave/pull/1091)
 <!-- ACTIVITY:END -->
 
 ## Connect
