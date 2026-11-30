@@ -33,7 +33,7 @@ Public upstream projects where I have authored merged pull requests, grouped by 
 <!-- PROJECTS:START -->
 ### Contributed projects (merged pull requests)
 
-- [aovestdipaperino/tokensave](https://github.com/aovestdipaperino/tokensave) — [175 merged PRs](https://github.com/aovestdipaperino/tokensave/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [aovestdipaperino/tokensave](https://github.com/aovestdipaperino/tokensave) — [238 merged PRs](https://github.com/aovestdipaperino/tokensave/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [aovestdipaperino/plank](https://github.com/aovestdipaperino/plank) — [7 merged PRs](https://github.com/aovestdipaperino/plank/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [alvarogaiotti/FIGBGET](https://github.com/alvarogaiotti/FIGBGET) — [1 merged PR](https://github.com/alvarogaiotti/FIGBGET/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [de-vri-es/serial2-rs](https://github.com/de-vri-es/serial2-rs) — [1 merged PR](https://github.com/de-vri-es/serial2-rs/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
@@ -50,11 +50,11 @@ Public upstream projects where I have authored merged pull requests, grouped by 
 A rolling snapshot of my public GitHub work, refreshed weekly. [All activity](https://github.com/atontini?tab=overview).
 
 <!-- ACTIVITY:START -->
-- 2026-11-23 — Merged pull request [aovestdipaperino/tokensave#1095](https://github.com/aovestdipaperino/tokensave/pull/1095)
-- 2026-11-22 — Merged pull request [aovestdipaperino/tokensave#1093](https://github.com/aovestdipaperino/tokensave/pull/1093)
-- 2026-11-22 — Pushed changes to [atontini/tokensave](https://github.com/atontini/tokensave)
-- 2026-11-22 — Merged pull request [aovestdipaperino/tokensave#1092](https://github.com/aovestdipaperino/tokensave/pull/1092)
-- 2026-11-22 — Merged pull request [aovestdipaperino/tokensave#1091](https://github.com/aovestdipaperino/tokensave/pull/1091)
+- 2026-11-30 — Merged pull request [aovestdipaperino/tokensave#1226](https://github.com/aovestdipaperino/tokensave/pull/1226)
+- 2026-11-30 — Merged pull request [aovestdipaperino/tokensave#1227](https://github.com/aovestdipaperino/tokensave/pull/1227)
+- 2026-11-29 — Merged pull request [aovestdipaperino/tokensave#1225](https://github.com/aovestdipaperino/tokensave/pull/1225)
+- 2026-11-29 — Merged pull request [aovestdipaperino/tokensave#1222](https://github.com/aovestdipaperino/tokensave/pull/1222)
+- 2026-11-29 — Merged pull request [aovestdipaperino/tokensave#1220](https://github.com/aovestdipaperino/tokensave/pull/1220)
 <!-- ACTIVITY:END -->
 
 ## Connect
