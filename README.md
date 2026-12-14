@@ -33,15 +33,15 @@ Public upstream projects where I have authored merged pull requests, grouped by 
 <!-- PROJECTS:START -->
 ### Contributed projects (merged pull requests)
 
-- [tokensave-dev/tokensave-cli](https://github.com/tokensave-dev/tokensave-cli) — [323 merged PRs](https://github.com/tokensave-dev/tokensave-cli/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
-- [tokensave-dev/tokensave-dev.github.io](https://github.com/tokensave-dev/tokensave-dev.github.io) — [31 merged PRs](https://github.com/tokensave-dev/tokensave-dev.github.io/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
-- [tokensave-dev/tokensave-core](https://github.com/tokensave-dev/tokensave-core) — [25 merged PRs](https://github.com/tokensave-dev/tokensave-core/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
-- [tokensave-dev/tokensave-mcp](https://github.com/tokensave-dev/tokensave-mcp) — [17 merged PRs](https://github.com/tokensave-dev/tokensave-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
-- [tokensave-dev/tokensave-docs](https://github.com/tokensave-dev/tokensave-docs) — [13 merged PRs](https://github.com/tokensave-dev/tokensave-docs/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
-- [tokensave-dev/tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) — [10 merged PRs](https://github.com/tokensave-dev/tokensave-plugins/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-cli](https://github.com/tokensave-dev/tokensave-cli) — [345 merged PRs](https://github.com/tokensave-dev/tokensave-cli/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-core](https://github.com/tokensave-dev/tokensave-core) — [44 merged PRs](https://github.com/tokensave-dev/tokensave-core/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-dev.github.io](https://github.com/tokensave-dev/tokensave-dev.github.io) — [41 merged PRs](https://github.com/tokensave-dev/tokensave-dev.github.io/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-mcp](https://github.com/tokensave-dev/tokensave-mcp) — [35 merged PRs](https://github.com/tokensave-dev/tokensave-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-docs](https://github.com/tokensave-dev/tokensave-docs) — [16 merged PRs](https://github.com/tokensave-dev/tokensave-docs/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-plugins](https://github.com/tokensave-dev/tokensave-plugins) — [13 merged PRs](https://github.com/tokensave-dev/tokensave-plugins/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [aovestdipaperino/plank](https://github.com/aovestdipaperino/plank) — [7 merged PRs](https://github.com/aovestdipaperino/plank/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [tokensave-dev/.github](https://github.com/tokensave-dev/.github) — [6 merged PRs](https://github.com/tokensave-dev/.github/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
-- [tokensave-dev/tokensave-benchmarks](https://github.com/tokensave-dev/tokensave-benchmarks) — [2 merged PRs](https://github.com/tokensave-dev/tokensave-benchmarks/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
+- [tokensave-dev/tokensave-benchmarks](https://github.com/tokensave-dev/tokensave-benchmarks) — [5 merged PRs](https://github.com/tokensave-dev/tokensave-benchmarks/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [alvarogaiotti/FIGBGET](https://github.com/alvarogaiotti/FIGBGET) — [1 merged PR](https://github.com/alvarogaiotti/FIGBGET/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [de-vri-es/serial2-rs](https://github.com/de-vri-es/serial2-rs) — [1 merged PR](https://github.com/de-vri-es/serial2-rs/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
 - [DevelopersLife/DevelopersLife.github.io](https://github.com/DevelopersLife/DevelopersLife.github.io) — [1 merged PR](https://github.com/DevelopersLife/DevelopersLife.github.io/pulls?q=is%3Apr+is%3Amerged+author%3Aatontini)
@@ -58,11 +58,11 @@ Public upstream projects where I have authored merged pull requests, grouped by 
 A rolling snapshot of my public GitHub work, refreshed weekly. [All activity](https://github.com/atontini?tab=overview).
 
 <!-- ACTIVITY:START -->
-- 2026-12-07 — Opened pull request [tokensave-dev/tokensave-dev.github.io#36](https://github.com/tokensave-dev/tokensave-dev.github.io/pull/36)
-- 2026-12-07 — Published a release in [tokensave-dev/tokensave-cli](https://github.com/tokensave-dev/tokensave-cli/releases)
-- 2026-12-07 — Merged pull request [tokensave-dev/tokensave-cli#1375](https://github.com/tokensave-dev/tokensave-cli/pull/1375)
-- 2026-12-07 — Merged pull request [tokensave-dev/tokensave-mcp#18](https://github.com/tokensave-dev/tokensave-mcp/pull/18)
-- 2026-12-07 — Merged pull request [tokensave-dev/tokensave-core#25](https://github.com/tokensave-dev/tokensave-core/pull/25)
+- 2026-12-14 — Opened pull request [tokensave-dev/tokensave-cli#1436](https://github.com/tokensave-dev/tokensave-cli/pull/1436)
+- 2026-12-14 — Opened pull request [JustVugg/colibri#3415](https://github.com/JustVugg/colibri/pull/3415)
+- 2026-12-14 — Opened pull request [JustVugg/colibri#3414](https://github.com/JustVugg/colibri/pull/3414)
+- 2026-12-14 — Opened pull request [JustVugg/colibri#3413](https://github.com/JustVugg/colibri/pull/3413)
+- 2026-12-14 — Opened pull request [JustVugg/colibri#3412](https://github.com/JustVugg/colibri/pull/3412)
 <!-- ACTIVITY:END -->
 
 ## Connect
